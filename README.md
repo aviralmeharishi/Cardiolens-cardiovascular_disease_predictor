@@ -4,7 +4,7 @@
 
 **Answer 17 simple questions. See how likely heart disease is for someone like you, with tips in English and Hindi.**
 
-### 🚀 [**Open the live app**](https://cardiolens-health-predictor.streamlit.app/)
+### 🚀 [**Open the live app**](https://cardiolens-health-predictor.streamlit.app/)  ·  📄 [**Project report**](Project%20Report.pdf)
 
 <sub>Free hosting puts the app to sleep when nobody uses it. If you see a "Zzzz" page, click the button and it is back in about a minute.</sub>
 
@@ -12,6 +12,9 @@
 
 > [!IMPORTANT]
 > This is a learning project, **not a medical test**. It cannot tell you whether you have heart disease. Please see a doctor for that.
+
+> [!NOTE]
+> The [project report](Project%20Report.pdf) is our original team capstone (8 members) and describes the **first version** of the model (LightGBM, accuracy 87.6%, recall 72%). Those numbers are not comparable with the scores below: that model used the broken columns and a different test split. This repo is my cleaned-up rebuild.
 
 ---
 
@@ -51,7 +54,6 @@ The file I was given had blood group, and it looked like the best clue by far. I
 
 My first version used these columns. This one does not, and the app no longer asks for them.
 
-> 📄 The original team capstone (PGPDSE, 8 members) is in [Capstone Report.pdf](Capstone%20Report.pdf). It describes that first version: LightGBM with accuracy 87.6% and recall 72%. Those numbers are **not comparable** with the scores below, because that model used the broken columns and a different test split. This repo is my cleaned-up rebuild.
 
 <details>
 <summary><b>🔧 For the technical readers: model, scores, steps and files</b></summary>
@@ -101,7 +103,7 @@ make_charts.py             draws the charts in assets/
 model.pkl                  trained model + column order + the 18% line
 Heart Disease Data.csv.gz  the data
 Capstone Notebook.ipynb    original capstone notebook: EDA, hypothesis tests, first models
-Capstone Report.pdf        the team's original final report (first version of the model)
+Project Report.pdf         the team's original final report (first version of the model)
 Data Description.md        column details and the data problems
 assets/                    charts (light and dark)
 ```
