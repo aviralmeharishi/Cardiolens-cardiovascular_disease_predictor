@@ -1,5 +1,4 @@
-lightgbm
 streamlit
 pandas
-scikit-learn
+scikit-learn==1.9.1
 google-genai>=1.0
