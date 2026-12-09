@@ -4,7 +4,7 @@
 
 **Answer 17 simple questions. See how likely heart disease is for someone like you, with tips in English and Hindi.**
 
-### 🚀 [**Open the live app**](https://cardiolens-health-predictor.streamlit.app/)  ·  📄 [**Project report**](Project%20Report.pdf)
+### 🚀 [**Open the live app**](https://cardiolens-cardiovasculardiseasepredictor-iazx9keugjtd4wjyuxbg.streamlit.app/)  ·  📄 [**Project report**](Project%20Report.pdf)
 
 <sub>Free hosting puts the app to sleep when nobody uses it. If you see a "Zzzz" page, click the button and it is back in about a minute.</sub>
 
